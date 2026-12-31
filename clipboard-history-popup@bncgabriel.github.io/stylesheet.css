@@ -237,7 +237,7 @@
 /* ---------- shared WhiteSur geometry ---------- */
 
 .cbw-whitesur.cbw-popup {
-  border-radius: 14px;
+  border-radius: 12px;
 }
 
 .cbw-whitesur .cbw-title {
@@ -269,28 +269,32 @@
 }
 
 .cbw-menu.cbw-whitesur {
-  border-radius: 14px;
-  border: none;
-  padding: 0;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 6px;
   min-width: 150px;
-  background-color: transparent;
-  box-shadow: none;
+  background-color: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.13), 0 7px 12px rgba(0, 0, 0, 0.13), 0 12px 20px rgba(0, 0, 0, 0.13), 0 0 0 2px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.12);
+  color: #242424;
 }
 
 .cbw-whitesur .cbw-menu-item {
-  border-radius: 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: transparent;
+  box-shadow: none;
 }
 
 /* ---------- WhiteSur light ---------- */
 
 .cbw-popup.cbw-whitesur.cbw-light {
-  background-color: rgba(245, 245, 245, 0.96);
-  border: none;
-  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.18);
-  color: #363636;
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.13), 0 7px 12px rgba(0, 0, 0, 0.13), 0 12px 20px rgba(0, 0, 0, 0.13), 0 0 0 2px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.12);
+  color: #242424;
 }
 
-.cbw-whitesur.cbw-light .cbw-title { color: #363636; }
+.cbw-whitesur.cbw-light .cbw-title { color: #242424; }
 
 .cbw-whitesur.cbw-light .cbw-clear {
   background-color: #ffffff;
@@ -324,18 +328,18 @@
   padding: 2px 4px 2px 2px;
 }
 
-.cbw-whitesur.cbw-light .cbw-text { color: #363636; }
-.cbw-whitesur.cbw-light .cbw-empty-title { color: #363636; }
+.cbw-whitesur.cbw-light .cbw-text { color: #242424; }
+.cbw-whitesur.cbw-light .cbw-empty-title { color: #242424; }
 .cbw-whitesur.cbw-light .cbw-empty-text { color: rgba(36, 36, 36, 0.55); }
 
 .cbw-menu.cbw-whitesur.cbw-light {
-  background-color: transparent;
-  border: none;
-  box-shadow: none;
-  color: #424242;
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.13), 0 7px 12px rgba(0, 0, 0, 0.13), 0 12px 20px rgba(0, 0, 0, 0.13), 0 0 0 2px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.12);
+  color: #242424;
 }
 .cbw-whitesur.cbw-light .cbw-menu-item:hover {
-  background-color: rgba(36, 36, 36, 0.10);
+  background-color: rgba(36, 36, 36, 0.12);
 }
 
 .cbw-whitesur.cbw-light .cbw-pin.active { background-color: rgba(46, 124, 247, 0.12); }
@@ -345,13 +349,13 @@
 /* ---------- WhiteSur dark ---------- */
 
 .cbw-popup.cbw-whitesur.cbw-dark {
-  background-color: rgba(36, 36, 36, 0.96);
-  border: 1px solid rgba(0, 0, 0, 0.75);
-  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.18);
-  color: #dadada;
+  background-color: rgba(51, 51, 51, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 7px 12px rgba(0, 0, 0, 0.2), 0 12px 20px rgba(0, 0, 0, 0.2), 0 0 0 2px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.75);
+  color: #dedede;
 }
 
-.cbw-whitesur.cbw-dark .cbw-title { color: #dadada; }
+.cbw-whitesur.cbw-dark .cbw-title { color: #dedede; }
 
 .cbw-whitesur.cbw-dark .cbw-clear {
   background-color: #656565;
@@ -380,18 +384,18 @@
 .cbw-whitesur.cbw-dark .cbw-item.selected:hover { background-color: rgba(222, 222, 222, 0.20); }
 .cbw-whitesur.cbw-dark .cbw-item.selected .cbw-text { color: #dedede; }
 
-.cbw-whitesur.cbw-dark .cbw-text { color: #dadada; }
-.cbw-whitesur.cbw-dark .cbw-empty-title { color: #dadada; }
+.cbw-whitesur.cbw-dark .cbw-text { color: #dedede; }
+.cbw-whitesur.cbw-dark .cbw-empty-title { color: #dedede; }
 .cbw-whitesur.cbw-dark .cbw-empty-text { color: rgba(222, 222, 222, 0.55); }
 
 .cbw-menu.cbw-whitesur.cbw-dark {
-  background-color: transparent;
-  border: none;
-  box-shadow: none;
-  color: #afafaf;
+  background-color: rgba(51, 51, 51, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 7px 12px rgba(0, 0, 0, 0.2), 0 12px 20px rgba(0, 0, 0, 0.2), 0 0 0 2px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.75);
+  color: #dedede;
 }
 .cbw-whitesur.cbw-dark .cbw-menu-item:hover {
-  background-color: rgba(222, 222, 222, 0.10);
+  background-color: rgba(222, 222, 222, 0.12);
 }
 
 .cbw-whitesur.cbw-dark .cbw-pin.active { background-color: rgba(46, 124, 247, 0.22); }
@@ -401,24 +405,24 @@
 /* ---------- WhiteSur Delete button ---------- */
 
 .cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger {
-  background-color: #ED5F5D;
-  border: 1px solid #ea4441;
+  background-color: transparent;
+  border: none;
   border-radius: 6px;
-  color: #ffffff;
-  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.18);
+  color: #ED5F5D;
+  box-shadow: none;
 }
 .cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger:hover {
-  background-color: #f07674;
-  border-color: #ec5a58;
-  color: #ffffff;
+  background-color: rgba(237, 95, 93, 0.14);
+  border: none;
+  color: #ED5F5D;
 }
-.cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger StLabel { font-weight: 700; }
+.cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger StLabel { font-weight: 400; }
 
 /* ---------- WhiteSur confirm dialog ---------- */
 
-.cbw-confirm-overlay.cbw-whitesur { border-radius: 14px; }
-.cbw-confirm-overlay.cbw-whitesur.cbw-light { background-color: rgba(245, 245, 245, 0.75); }
-.cbw-confirm-overlay.cbw-whitesur.cbw-dark { background-color: rgba(36, 36, 36, 0.75); }
+.cbw-confirm-overlay.cbw-whitesur { border-radius: 12px; }
+.cbw-confirm-overlay.cbw-whitesur.cbw-light { background-color: rgba(255, 255, 255, 0.75); }
+.cbw-confirm-overlay.cbw-whitesur.cbw-dark { background-color: rgba(51, 51, 51, 0.75); }
 
 .cbw-confirm.cbw-whitesur {
   border-radius: 12px;
@@ -428,16 +432,16 @@
   min-width: 330px;
 }
 .cbw-confirm.cbw-whitesur.cbw-light {
-  background-color: rgba(245, 245, 245, 0.96);
-  border: none;
-  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.18);
-  color: #363636;
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.13), 0 7px 12px rgba(0, 0, 0, 0.13), 0 12px 20px rgba(0, 0, 0, 0.13), 0 0 0 2px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.12);
+  color: #242424;
 }
 .cbw-confirm.cbw-whitesur.cbw-dark {
-  background-color: rgba(36, 36, 36, 0.96);
-  border-color: rgba(0, 0, 0, 0.75);
-  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.18);
-  color: #dadada;
+  background-color: rgba(51, 51, 51, 0.96);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 7px 12px rgba(0, 0, 0, 0.2), 0 12px 20px rgba(0, 0, 0, 0.2), 0 0 0 2px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.75);
+  color: #dedede;
 }
 
 .cbw-whitesur .cbw-confirm-title {
