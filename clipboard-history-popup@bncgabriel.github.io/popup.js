@@ -150,6 +150,7 @@ export class ClipboardPopup {
             style_class: 'cbw-scroll',
             hscrollbar_policy: St.PolicyType.NEVER,
             vscrollbar_policy: St.PolicyType.AUTOMATIC,
+            overlay_scrollbars: this._whitesur,
             x_expand: true,
             y_expand: true,
         });

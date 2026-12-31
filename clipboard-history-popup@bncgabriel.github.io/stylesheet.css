@@ -239,6 +239,15 @@
 .cbw-whitesur.cbw-popup {
   border-radius: 12px;
   padding-left: 14px;
+  padding-right: 5px;
+}
+
+.cbw-whitesur .cbw-header {
+  padding-right: 9px;
+}
+
+.cbw-whitesur .cbw-list {
+  padding-right: 9px;
 }
 
 .cbw-whitesur .cbw-title {
@@ -506,7 +515,7 @@
 
 .cbw-whitesur .cbw-scroll StScrollBar {
   padding: 0;
-  margin: 3px;
+  margin: 0;
   min-width: 4px;
   min-height: 4px;
 }
