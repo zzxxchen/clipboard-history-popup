@@ -405,18 +405,18 @@
 /* ---------- WhiteSur Delete button ---------- */
 
 .cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger {
-  background-color: transparent;
-  border: none;
+  background-color: #ED5F5D;
+  border: 1px solid #ea4441;
   border-radius: 6px;
-  color: #ED5F5D;
-  box-shadow: none;
+  color: #ffffff;
+  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.18);
 }
 .cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger:hover {
-  background-color: rgba(237, 95, 93, 0.14);
-  border: none;
-  color: #ED5F5D;
+  background-color: #f07674;
+  border-color: #ec5a58;
+  color: #ffffff;
 }
-.cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger StLabel { font-weight: 400; }
+.cbw-menu.cbw-whitesur .cbw-menu-item.cbw-danger StLabel { font-weight: 700; }
 
 /* ---------- WhiteSur confirm dialog ---------- */
 
